@@ -44,6 +44,9 @@ function dxpr_cms_installer_install_tasks(): array {
     'dxpr_cms_installer_rebuild_theme' => [
       // Rebuild theme CSS.
     ],
+    'dxpr_cms_installer_trust_composer_patches' => [
+      // Let Automatic Updates accept cweagans/composer-patches.
+    ],
     ConfigureMultilingualForm::INSTALL_LANGUAGES_TASK => [
       'display_name' => t('Multilingual imports'),
       'type' => 'batch',
@@ -104,4 +107,18 @@ function dxpr_cms_uninstall_unused_ai_modules(): void {
 function dxpr_cms_installer_rebuild_theme(): void {
   require_once \Drupal::service('extension.list.theme')->getPath('dxpr_theme') . '/dxpr_theme_callbacks.inc';
   dxpr_theme_css_cache_build('dxpr_theme');
+}
+
+/**
+ * Trusts the Composer plugins that are allowed in composer.json for Automatic Updates.
+ *
+ * cweagans/composer-patches applies the patches DXPR CMS ships, and
+ * tbachert/spi is pulled in by the OpenTelemetry SDK. Both are allowed in
+ * composer.json, but Package Manager reports any allowed plugin it does not
+ * know as unsupported, on every fresh install.
+ */
+function dxpr_cms_installer_trust_composer_patches(): void {
+  \Drupal::configFactory()->getEditable('package_manager.settings')
+    ->set('additional_trusted_composer_plugins', ['cweagans/composer-patches', 'tbachert/spi'])
+    ->save();
 }
