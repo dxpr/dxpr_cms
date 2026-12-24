@@ -14,7 +14,7 @@ config:
     easy_email_theme: "*"
   actions:
     mailsystem.settings:
-      simple_config_update:
+      simpleConfigUpdate:
         theme: 'easy_email_theme'
         defaults:
           sender: symfony_mailer_lite

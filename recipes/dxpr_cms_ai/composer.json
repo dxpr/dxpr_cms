@@ -4,14 +4,14 @@
     "type": "drupal-recipe",
     "license": "GPL-2.0-or-later",
     "require": {
-        "drupal/core": "^11.3",
+        "drupal/core": "^11.3 || ^12",
         "drupal/ai": "^1.3",
         "drupal/ai_agents": "^1.2",
         "drupal/ai_image_alt_text": "^1",
         "drupal/ai_provider_dxpr": "^1.0",
         "drupal/ai_checklist": "^1.0",
-        "drupal/ai_social_posts": "^1.0@beta",
-        "drupal/rl_sorting": "^1.0@beta",
+        "drupal/ai_social_posts": "^1.0",
+        "drupal/rl_sorting": "^1.0",
         "drupal/dxpr_cms_privacy_basic": "*",
         "drupal/dxpr_cms_roles": "*",
         "drupal/ai_content_strategy": "^1.2",
@@ -30,5 +30,5 @@
         "drupal/dxpr_cms_ai_linkedin_posts": "Adds LinkedIn-specific AI social post generation for professional content.",
         "drupal/dxpr_cms_multilingual": "Adds AI-powered translation workflows for multilingual content."
     },
-    "version": "1.0.0-beta1"
+    "version": "1.0.0"
 }

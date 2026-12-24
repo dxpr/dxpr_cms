@@ -20,5 +20,5 @@ config:
     help: '*'
   actions:
     system.theme:
-      simple_config_update:
+      simpleConfigUpdate:
         default: dxpr_theme

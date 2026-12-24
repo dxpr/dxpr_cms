@@ -53,7 +53,7 @@ config:
       addNodeTypes: ['blog']
     # Configure blog header block placement
     block.block.dxpr_theme_blogheader:
-      simple_config_update:
+      setProperties:
         status: true
         region: highlighted
         weight: -8

@@ -27,7 +27,7 @@ config:
     menu_link_attributes: '*'
   actions:
     system.site:
-      simple_config_update:
+      simpleConfigUpdate:
         name: 'DXPR CMS'
         page.front: '/home'
     user.role.content_administrator:

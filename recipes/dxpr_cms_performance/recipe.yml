@@ -13,7 +13,7 @@ config:
     speculative_loading: '*'
   actions:
     system.performance:
-      simple_config_update:
+      simpleConfigUpdate:
         _core:
           default_config_hash: jtno5biznHZbrIgKwzq-ze-7XaQxLCGe6PeUOR7bRiQ
         cache:
@@ -24,6 +24,6 @@ config:
         js:
           compress: true
     speculative_loading.settings:
-      simple_config_update:
+      simpleConfigUpdate:
         mode: prerender
         eagerness: eager
