@@ -112,7 +112,7 @@ function dxpr_cms_installer_rebuild_theme(): void {
 /**
  * Trusts the Composer plugins that are allowed in composer.json for Automatic Updates.
  *
- * cweagans/composer-patches applies the patches DXPR CMS ships, and
+ * The cweagans/composer-patches plugin applies the patches DXPR CMS ships, and
  * tbachert/spi is pulled in by the OpenTelemetry SDK. Both are allowed in
  * composer.json, but Package Manager reports any allowed plugin it does not
  * know as unsupported, on every fresh install.
