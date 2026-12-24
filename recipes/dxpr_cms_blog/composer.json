@@ -10,7 +10,7 @@
         "drupal/dxpr_cms_dxpr_builder": "*",
         "drupal/dxpr_builder": "^3.0.0-alpha1",
         "drupal/dxpr_theme_helper": "^3.0.0",
-        "drupal/better_exposed_filters": "^7",
+        "drupal/better_exposed_filters": "^7 || ^8",
         "drupal/selective_better_exposed_filters": "^3 || ^4"
     },
     "suggest": {

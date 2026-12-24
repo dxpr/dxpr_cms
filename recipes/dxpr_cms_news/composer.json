@@ -7,7 +7,7 @@
         "drupal/core": "^11.3 || ^12",
         "drupal/add_content_by_bundle": "^2.0.2",
         "drupal/dxpr_cms_page": "*",
-        "drupal/better_exposed_filters": "^7",
+        "drupal/better_exposed_filters": "^7 || ^8",
         "drupal/selective_better_exposed_filters": "^3 || ^4"
     },
     "suggest": {
