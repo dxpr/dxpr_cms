@@ -19,5 +19,5 @@
   "suggest": {
     "drupal/dxpr_cms_multilingual": "Adds multilingual support for translating events into multiple languages."
   },
-  "version": "1.0.0-beta1"
+  "version": "1.0.0"
 }

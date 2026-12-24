@@ -19,5 +19,5 @@
     "suggest": {
         "drupal/dxpr_cms_google_analytics": "Adds tracking of website traffic using Google Analytics and Google Tag Manager."
     },
-    "version": "1.0.0-beta1"
+    "version": "1.0.0"
 }

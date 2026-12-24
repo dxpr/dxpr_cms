@@ -14,5 +14,5 @@
         "drupal/dxpr_cms_seo_tools": "Adds meta tags, XML sitemap, robots.txt management, and SEO analysis for news content.",
         "drupal/dxpr_cms_ai": "Adds AI-powered content generation, analysis, and social media post creation."
     },
-    "version": "1.0.0-beta1"
+    "version": "1.0.0"
 }

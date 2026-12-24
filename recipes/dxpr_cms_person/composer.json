@@ -9,5 +9,5 @@
         "drupal/dxpr_cms_page": "*",
         "drupal/telephone": "^2.0"
     },
-    "version": "1.0.0-beta1"
+    "version": "1.0.0"
 }

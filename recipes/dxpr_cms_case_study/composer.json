@@ -11,5 +11,5 @@
     "suggest": {
         "drupal/dxpr_cms_seo_tools": "Adds meta tags, XML sitemap, and SEO analysis for case study content."
     },
-    "version": "1.0.0-beta1"
+    "version": "1.0.0"
 }

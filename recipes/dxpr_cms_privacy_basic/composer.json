@@ -11,5 +11,5 @@
         "drupal/klaro": "^3",
         "drupal/menu_link_attributes": "^1.5"
     },
-    "version": "1.0.0-beta1"
+    "version": "1.0.0"
 }
