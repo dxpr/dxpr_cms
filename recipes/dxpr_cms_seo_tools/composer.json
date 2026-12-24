@@ -7,14 +7,14 @@
         "drupal/bpmn_io": "^3.0",
         "drupal/core": "^11.3 || ^12",
         "drupal/eca": "^3.0",
-        "drupal/field_group": "^4.0",
+        "drupal/field_group": "^4.0 || ^5.0@beta",
         "drupal/focal_point": "^2.1",
         "drupal/metatag": "^2",
         "drupal/robotstxt": "^1.6",
         "drupal/seo_checklist": "^5.2.1",
         "drupal/simple_sitemap": "^4.2.2",
         "drupal/sitemap": "^2",
-        "drupal/token_or": "^2.2"
+        "drupal/token_or": "^2.2 || ^3.0@beta"
     },
     "suggest": {
         "drupal/dxpr_cms_google_analytics": "Adds tracking of website traffic using Google Analytics and Google Tag Manager."

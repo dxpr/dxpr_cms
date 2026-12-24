@@ -225,7 +225,7 @@ class ConfigureAPIKeysForm extends FormBase implements ContainerInjectionInterfa
    * @phpstan-param array<string, mixed> $form
    */
   public function validateForm(array &$form, FormStateInterface $form_state): void {
-    $key = trim((string) $form_state->getValue('dxpr_key'));
+    $key = trim((string) $form_state->getValue('dxpr_key'), " \n\r\t\v\0");
     $form_state->setValue('dxpr_key', $key);
 
     if (!empty($key)) {

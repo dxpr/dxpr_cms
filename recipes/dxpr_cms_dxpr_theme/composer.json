@@ -5,7 +5,7 @@
     "license": ["GPL-2.0-or-later"],
     "require": {
         "drupal/core": "^11.3 || ^12",
-        "drupal/bootstrap5": "^4.0.3",
+        "drupal/bootstrap5": "^4.0.3 || ^5.0@beta",
         "drupal/dxpr_theme": "^8",
         "drupal/dxpr_theme_helper": "^3.0.0",
         "drupal/media_library_form_element": "^2.1.1"

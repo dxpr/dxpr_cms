@@ -6,7 +6,8 @@
     "require": {
         "drupal/core": "^11.3 || ^12",
         "drupal/add_content_by_bundle": "^2.0.2",
-        "drupal/dxpr_cms_page": "*"
+        "drupal/dxpr_cms_page": "*",
+        "drupal/telephone": "^2.0"
     },
     "version": "1.0.0-beta1"
 }

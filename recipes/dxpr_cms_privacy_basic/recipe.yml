@@ -27,7 +27,7 @@ config:
       simpleConfigUpdate:
         consentModal.privacyPolicy.url: 'internal:/privacy-policy'
     klaro.klaro_app.cms:
-      simpleConfigUpdate:
+      setProperties:
         label: 'DXPR CMS'
     menu_link_attributes.config:
       simpleConfigUpdate:

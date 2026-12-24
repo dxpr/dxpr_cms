@@ -10,7 +10,7 @@
         "drupal/dashboard": "^2",
         "drupal/gin": "^5.0",
         "drupal/gin_toolbar": "^3.0.2",
-        "drupal/sam": "^1.2",
+        "drupal/sam": "^1.2 || ^2",
         "drupal/tagify": "^2.0"
     },
     "version": "1.0.0-beta1"

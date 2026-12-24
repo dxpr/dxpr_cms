@@ -8,7 +8,7 @@
         "drupal/contact_block": "^2.0",
         "drupal/dxpr_cms_content_type_base": "*",
         "drupal/dxpr_builder": "^3",
-        "drupal/field_group": "^4.0",
+        "drupal/field_group": "^4.0 || ^5.0@beta",
         "drupal/dxpr_theme_helper": "^3.0.0",
         "drupal/menu_link_attributes": "^1.5.0"
     },

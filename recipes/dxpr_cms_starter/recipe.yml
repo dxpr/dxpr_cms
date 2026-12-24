@@ -60,11 +60,6 @@ config:
       - core.entity_view_mode.user.compact
       - views.view.user_admin_people
   actions:
-    package_manager.settings:
-      simpleConfigUpdate:
-        additional_trusted_composer_plugins:
-          # This is indirectly added by `drupal/core-dev`.
-          - tbachert/spi
     project_browser.admin_settings:
       simpleConfigUpdate:
         allowed_projects:

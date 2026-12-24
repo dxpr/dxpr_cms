@@ -78,7 +78,7 @@ config:
         reference_defaults:
           - node
     tmgmt.translator.ai:
-      simpleConfigUpdate:
+      setProperties:
         auto_accept: true
         settings:
           model_selection_type: ai_translate

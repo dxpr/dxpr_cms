@@ -118,7 +118,11 @@ function dxpr_cms_installer_rebuild_theme(): void {
  * know as unsupported, on every fresh install.
  */
 function dxpr_cms_installer_trust_composer_patches(): void {
-  \Drupal::configFactory()->getEditable('package_manager.settings')
-    ->set('additional_trusted_composer_plugins', ['cweagans/composer-patches', 'tbachert/spi'])
-    ->save();
+  // Drupal 12 dropped this setting and trusts every allowed plugin.
+  $settings = \Drupal::configFactory()->getEditable('package_manager.settings');
+  if ($settings->get('additional_trusted_composer_plugins') !== NULL) {
+    $settings
+      ->set('additional_trusted_composer_plugins', ['cweagans/composer-patches', 'tbachert/spi'])
+      ->save();
+  }
 }

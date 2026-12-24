@@ -12,7 +12,7 @@
   },
   "require": {
     "drupal/core": "^10.3 || ^11 || ^12",
-    "drupal/easy_email": "^3.0.2",
+    "drupal/easy_email": "^3.0.2 || ^4",
     "drupal/easy_email_theme": "^1",
     "drupal/mailsystem": "^4",
     "drupal/symfony_mailer_lite": "^2.0.1"

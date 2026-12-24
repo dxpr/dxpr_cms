@@ -49,13 +49,13 @@ config:
 
     # Configure news block placements
     block.block.dxpr_theme_newsroom:
-      simple_config_update:
+      setProperties:
         status: true
         region: highlighted
         weight: -7
 
     block.block.dxpr_theme_mediakit:
-      simple_config_update:
+      setProperties:
         status: true
         region: content_bottom
         weight: 0

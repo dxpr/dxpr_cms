@@ -8,7 +8,7 @@
         "drupal/add_content_by_bundle": "^2.0.2",
         "drupal/dxpr_cms_page": "*",
         "drupal/better_exposed_filters": "^7",
-        "drupal/selective_better_exposed_filters": "^3"
+        "drupal/selective_better_exposed_filters": "^3 || ^4"
     },
     "suggest": {
         "drupal/dxpr_cms_seo_tools": "Adds meta tags, XML sitemap, robots.txt management, and SEO analysis for news content.",
