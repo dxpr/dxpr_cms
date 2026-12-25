@@ -19,13 +19,16 @@ jobs:
           extensions: dom, gd, mbstring, pdo_sqlite, sqlite3
           tools: composer:v2
           coverage: none
-      - name: Check against Drupal 12
+      - name: Check against the newest Drupal version the dependencies allow
         run: |
           site="$(mktemp -d)"
           rsync -a --exclude=.git --exclude=vendor "$GITHUB_WORKSPACE/" "$site/"
           cd "$site"
-          composer require 'drupal/core-recommended:^12@beta' 'drupal/core-composer-scaffold:^12@beta' \
-            'drupal/core-project-message:^12@beta' 'drupal/core-dev:^12@beta' --no-update
+          # Several modules in the recipes have no release for Drupal 12 yet.
+          # Composer moves this check to Drupal 12 by itself once they all do.
+          # Until then the deprecation rules report code that Drupal 12 removes.
+          composer require 'drupal/core-recommended:^11.4 || ^12' 'drupal/core-composer-scaffold:^11.4 || ^12' \
+            'drupal/core-project-message:^11.4 || ^12' 'drupal/core-dev:^11.4 || ^12' --no-update
           analyse=(web/modules/custom web/profiles/dxpr_cms_installer recipes)
           composer config allow-plugins.phpstan/extension-installer false
           composer require --dev 'phpstan/phpstan:^2' 'mglaman/phpstan-drupal:^2' \
