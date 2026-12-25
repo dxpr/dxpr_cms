@@ -162,4 +162,16 @@ trait ContentModelTestTrait {
     }
   }
 
+  /**
+   * Asserts that an array contains the given keys and values, at any depth.
+   *
+   * @param array $subset
+   *   The expected keys and values.
+   * @param array $array
+   *   The array to check.
+   */
+  protected function assertArraySubset(array $subset, array $array): void {
+    $this->assertEquals(array_replace_recursive($array, $subset), $array);
+  }
+
 }

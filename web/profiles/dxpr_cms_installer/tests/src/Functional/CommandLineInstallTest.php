@@ -22,6 +22,13 @@ class CommandLineInstallTest extends TestCase {
   use TestSetupTrait;
 
   /**
+   * The full path to the Drupal root.
+   *
+   * @var string
+   */
+  private string $root;
+
+  /**
    * The full path to the test site directory.
    *
    * @var string

@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Drupal\Tests\dxpr_cms_blog\Functional;
 
-use DMS\PHPUnitExtensions\ArraySubset\ArraySubsetAsserts;
 use Drupal\Core\Entity\EntityDisplayRepositoryInterface;
 use Drupal\Core\Field\FieldStorageDefinitionInterface;
 use Drupal\FunctionalTests\Core\Recipe\RecipeTestTrait;
@@ -16,7 +15,6 @@ use Drupal\Tests\dxpr_cms_content_type_base\ContentModelTestTrait;
  */
 class ComponentValidationTest extends BrowserTestBase {
 
-  use ArraySubsetAsserts;
   use ContentModelTestTrait;
   use RecipeTestTrait;
 
