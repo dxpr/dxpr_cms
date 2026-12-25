@@ -44,5 +44,9 @@ jobs:
               level: 1
               drupal:
                   drupal_root: web
+              ignoreErrors:
+                  # Drupal's create() methods use this pattern. Drupal core
+                  # ignores it as well.
+                  - identifier: new.static
           NEON
           vendor/bin/phpstan analyse --configuration=drupal-quality.neon --no-progress --memory-limit=1G "${analyse[@]}"

@@ -34,7 +34,7 @@ class ComponentValidationTest extends BrowserTestBase {
       $path,
     ];
     $process = (new Process($arguments))
-      ->setWorkingDirectory($this->getDrupalRoot())
+      ->setWorkingDirectory($this->root)
       ->setEnv([
         'DRUPAL_DEV_SITE_PATH' => $this->siteDirectory,
         // Ensure that the command boots Drupal into a state where it knows it's

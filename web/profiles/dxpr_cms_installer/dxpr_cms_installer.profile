@@ -106,6 +106,7 @@ function dxpr_cms_uninstall_unused_ai_modules(): void {
  */
 function dxpr_cms_installer_rebuild_theme(): void {
   require_once \Drupal::service('extension.list.theme')->getPath('dxpr_theme') . '/dxpr_theme_callbacks.inc';
+  // @phpstan-ignore function.notFound
   dxpr_theme_css_cache_build('dxpr_theme');
 }
 
